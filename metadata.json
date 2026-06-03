@@ -1,0 +1,6 @@
+{
+  "name": "MechTech Solutions",
+  "description": "Leading provider of high-precision GPS tracking, fleet management, smart HD CCTV network surveillance, custom IoT security sensors, and comprehensive IT services in Jabalpur, Madhya Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
